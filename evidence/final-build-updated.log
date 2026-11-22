@@ -1,0 +1,4 @@
+> build
+> node scripts/build.mjs
+
+Build completed: 7 static assets

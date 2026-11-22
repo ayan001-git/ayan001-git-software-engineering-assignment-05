@@ -1,0 +1,5 @@
+$ npm run check
+exit=0
+
+> check
+> node --check app.js && node --check validator.js && node --check rooms.js && node --check service.js

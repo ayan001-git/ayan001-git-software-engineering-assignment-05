@@ -1,0 +1,7 @@
+ID,Category,Classification,Cause or event and consequence,Evidence,Likelihood before,Impact before,Score before,Mitigation,Owner,Verification,Residual likelihood,Residual impact,Residual score
+R01,Correctness,Confirmed,Non-string time causes crash,baseline/validator.js and baseline-risk-reproduction.log,2,2,4,Guard non-string values in parseTime,Student maintainer,final/tests/mitigations.test.mjs,1,1,1
+R02,Correctness / data integrity,Confirmed,Early overlap hides invalid later booking,baseline/validator.js and baseline-risk-reproduction.log,2,3,6,Validate all records before overlap,Student maintainer,final/tests/mitigations.test.mjs,1,2,2
+R03,Agent operations,Confirmed,No AGENTS.md policy in reconstructed baseline,baseline file inventory,2,2,4,Add final/AGENTS.md with safeguards,Student maintainer,final/AGENTS.md inspection,1,2,2
+R04,Maintainability,Plausible / unverified,Manual DOM display may drift during future room additions,final/app.js,2,1,2,Future browser UI test,Student maintainer,Not executed; planned,2,1,2
+R05,Security,Plausible / unverified,Future unsafe DOM interpolation may allow XSS,final/app.js currently uses textContent,1,3,3,Maintain textContent and review changes,Student maintainer,Code inspection,1,2,2
+R06,Dependency,Unsupported,AI suggested third-party vulnerability with no declared third-party packages,final/package.json,1,1,1,Reject unsupported claim,Student maintainer,package.json review,1,1,1

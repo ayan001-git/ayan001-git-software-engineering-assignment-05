@@ -1,0 +1,13 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {rooms} from '../rooms.js';import {filterRooms,checkRoom} from '../service.js';import {parseTime,validateRequest} from '../validator.js';
+test('four independent fictional rooms',()=>{assert.equal(rooms.length,4);assert.equal(new Set(rooms.map(r=>r.id)).size,4);});
+test('capacity inclusive',()=>{assert.ok(filterRooms(6).some(r=>r.id==='A'));assert.ok(!filterRooms(7).some(r=>r.id==='A'));});
+test('all required equipment',()=>{assert.deepEqual(filterRooms(4,['Projector','Whiteboard']).map(r=>r.id),['B','D']);});
+test('no matches',()=>assert.deepEqual(filterRooms(21),[]));
+test('blocked room cannot be booked',()=>assert.equal(checkRoom('D',840,900).code,'blocked'));
+test('room specific schedule',()=>{assert.equal(checkRoom('A',660,720).available,true);assert.equal(checkRoom('B',660,720).code,'overlap');});
+test('unknown room fails closed',()=>assert.equal(checkRoom('Z',660,720).available,false));
+test('strict time and max duration',()=>{assert.equal(checkRoom('A',540,600).available,false);assert.equal(checkRoom('A',660,780).available,true);assert.equal(checkRoom('A',660,781).available,false);});
+test('touching endpoints',()=>assert.equal(checkRoom('A',660,720).available,true));
+test('24:00 parser boundary',()=>{assert.equal(parseTime('24:00'),1440);assert.equal(parseTime('24:01'),null);});
+test('bookings immutable',()=>{const before=JSON.stringify(rooms);checkRoom('A',660,720);assert.equal(JSON.stringify(rooms),before);});

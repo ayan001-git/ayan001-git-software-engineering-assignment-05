@@ -1,0 +1,12 @@
+{
+  "name": "smart-campus-a05-baseline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check app.js && node --check validator.js && node --check rooms.js && node --check service.js",
+    "build": "node scripts/build.mjs",
+    "serve": "python -m http.server 8000"
+  }
+}
+

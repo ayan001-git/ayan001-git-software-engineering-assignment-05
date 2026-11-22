@@ -1,0 +1,4 @@
+$ node evidence/mitigation-reproduction.mjs
+exit=0
+M01 baseline exception: TypeError Cannot read properties of null (reading 'trim')
+M02 baseline result: {"available":false,"code":"overlap","message":"The requested time overlaps an existing booking."}

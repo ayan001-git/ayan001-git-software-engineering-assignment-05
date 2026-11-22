@@ -1,0 +1,42 @@
+> test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: four independent fictional rooms
+ok 1 - four independent fictional rooms
+# Subtest: capacity inclusive
+ok 2 - capacity inclusive
+# Subtest: all required equipment
+ok 3 - all required equipment
+# Subtest: no matches
+ok 4 - no matches
+# Subtest: blocked room cannot be booked
+ok 5 - blocked room cannot be booked
+# Subtest: room specific schedule
+ok 6 - room specific schedule
+# Subtest: unknown room fails closed
+ok 7 - unknown room fails closed
+# Subtest: strict time and max duration
+ok 8 - strict time and max duration
+# Subtest: touching endpoints
+ok 9 - touching endpoints
+# Subtest: 24:00 parser boundary
+ok 10 - 24:00 parser boundary
+# Subtest: bookings immutable
+ok 11 - bookings immutable
+# Subtest: M01 parser fails closed on non-string input
+ok 12 - M01 parser fails closed on non-string input
+# Subtest: M02 invalid later booking cannot be concealed by earlier overlap
+ok 13 - M02 invalid later booking cannot be concealed by earlier overlap
+# Subtest: M02 all valid bookings retain half-open overlap behavior
+ok 14 - M02 all valid bookings retain half-open overlap behavior
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+
+These summaries reflect executed local test logs; detailed timing and output are in the student submission archive.

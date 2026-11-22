@@ -1,0 +1,7 @@
+$ npm run build
+exit=0
+
+> build
+> node scripts/build.mjs
+
+Build completed: 7 static assets
