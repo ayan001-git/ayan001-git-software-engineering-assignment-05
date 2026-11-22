@@ -3,7 +3,7 @@
 **Student:** Tursynmamet Ayan  
 **ID:** 24B032074  
 **Project:** Smart Campus Room Availability Checker  
-**Course practice references:** Lesson #09 and Lesson #10 (exact practice calendar dates not supplied)  
+**Lecture and practice schedule:** Tuesday, 13:00–16:00  
 **AI assistant:** ChatGPT (GPT-6)
 
 ## Submission map
