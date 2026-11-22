@@ -1,0 +1,82 @@
+$ npm test
+exit=0
+
+> test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: four independent fictional rooms
+ok 1 - four independent fictional rooms
+  ---
+  duration_ms: 1.291125
+  type: 'test'
+  ...
+# Subtest: capacity inclusive
+ok 2 - capacity inclusive
+  ---
+  duration_ms: 0.349599
+  type: 'test'
+  ...
+# Subtest: all required equipment
+ok 3 - all required equipment
+  ---
+  duration_ms: 0.977551
+  type: 'test'
+  ...
+# Subtest: no matches
+ok 4 - no matches
+  ---
+  duration_ms: 0.256188
+  type: 'test'
+  ...
+# Subtest: blocked room cannot be booked
+ok 5 - blocked room cannot be booked
+  ---
+  duration_ms: 0.39595
+  type: 'test'
+  ...
+# Subtest: room specific schedule
+ok 6 - room specific schedule
+  ---
+  duration_ms: 0.343671
+  type: 'test'
+  ...
+# Subtest: unknown room fails closed
+ok 7 - unknown room fails closed
+  ---
+  duration_ms: 0.230149
+  type: 'test'
+  ...
+# Subtest: strict time and max duration
+ok 8 - strict time and max duration
+  ---
+  duration_ms: 0.167103
+  type: 'test'
+  ...
+# Subtest: touching endpoints
+ok 9 - touching endpoints
+  ---
+  duration_ms: 0.398233
+  type: 'test'
+  ...
+# Subtest: 24:00 parser boundary
+ok 10 - 24:00 parser boundary
+  ---
+  duration_ms: 0.596483
+  type: 'test'
+  ...
+# Subtest: bookings immutable
+ok 11 - bookings immutable
+  ---
+  duration_ms: 0.340235
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 109.296767
