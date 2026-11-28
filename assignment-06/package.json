@@ -1,0 +1,1 @@
+{"name":"smart-campus-assignment-06","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test tests/test.mjs","check":"node --check code/engine.js && node --check code/ui.js && node --check lowcode/engine.js && node --check lowcode/ui.js","serve":"node scripts/server.mjs"}}
